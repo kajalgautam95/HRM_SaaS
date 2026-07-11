@@ -21,6 +21,12 @@ function Sidebar() {
         <li>
           <Link to="/payroll">💰 Payroll</Link>
         </li>
+        <li>
+          <Link to="/attendance">🕒 Attendance</Link>
+        </li>
+        <li>
+          <Link to="/departments">🏢 Departments</Link>
+        </li>
       </ul>
     </div>
   );
