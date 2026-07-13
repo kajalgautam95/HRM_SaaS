@@ -1,10 +1,10 @@
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 function Navbar() {
   const navigate = useNavigate();
 
   const handleLogout = () => {
-    navigate("/");
+    navigate("/logout");
   };
 
   return (
@@ -14,8 +14,12 @@ function Navbar() {
       </div>
 
       <div className="navbar-right">
-        <span className="admin-name">👤 Admin</span>
-
+        <Link to="/profile" className="admin-name">
+          👤 Admin
+        </Link>
+        <Link to="/settings" className="settings-btn">
+          ⚙️ Settings
+        </Link>
         <button className="logout-btn" onClick={handleLogout}>
           Logout
         </button>
