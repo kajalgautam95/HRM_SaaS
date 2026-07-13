@@ -151,14 +151,20 @@ function Employees() {
                     value={newEmployee.department}
                     onChange={handleChange}
                   />
-
-                  <input
-                    type="text"
-                    placeholder="Designation"
+                  <select
                     name="designation"
                     value={newEmployee.designation}
                     onChange={handleChange}
-                  />
+                  >
+                    <option value="">Select Designation</option>
+                    <option value="Software Engineer">Software Engineer</option>
+                    <option value="HR Manager">HR Manager</option>
+                    <option value="Accountant">Accountant</option>
+                    <option value="Sales Executive">Sales Executive</option>
+                    <option value="Marketing Executive">
+                      Marketing Executive
+                    </option>
+                  </select>
 
                   <input
                     type="number"
@@ -208,6 +214,7 @@ function Employees() {
                 <th>Salary</th>
 
                 <th>Joining Date</th>
+                <th>Assigned Tasks</th>
 
                 <th>Action</th>
               </tr>
@@ -227,6 +234,7 @@ function Employees() {
                   <td>{employee.designation}</td>
 
                   <td>₹ {employee.salary}</td>
+                  <td>5</td>
 
                   <td>{employee.joiningDate}</td>
 
